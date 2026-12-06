@@ -35,6 +35,7 @@ Create or update an Architecture Decision Record (ADR) only when the user explic
 
 Use a written plan in plan mode or when the work spans packages, changes a public contract, or migrates stored data. Write the plan before you make changes.
 
+- Write one plan for each feature. Do not write a single plan for the whole application. Split a large effort into separate feature plans.
 - Create each implementation plan from the shared template. [PLAN.md](https://github.com/istaari/best-practices/blob/main/PLAN.md)
 - Save each plan to `docs/plan/<feature-name>.md`.
 - Mark each task's checkbox (`- [x]`) as soon as its verification passes.
